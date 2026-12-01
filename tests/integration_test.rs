@@ -1,6 +1,6 @@
-//! Integration tests for sigmaos-omarchy-ui.
+//! Integration tests for sigmaos-ui-tokens.
 
-use sigmaos_omarchy_ui::{Tokens, default_components};
+use sigmaos_ui_tokens::{Tokens, default_components};
 
 #[test]
 fn test_token_css() {

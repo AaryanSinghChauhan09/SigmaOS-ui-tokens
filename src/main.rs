@@ -1,6 +1,6 @@
-//! omarchy-ui — UI design tokens + components CLI.
+//! ui-tokens — UI design tokens + components CLI.
 
-use sigmaos_omarchy_ui::{Tokens, default_components};
+use sigmaos_ui_tokens::{Tokens, default_components};
 
 fn main() {
     let t = Tokens::default();

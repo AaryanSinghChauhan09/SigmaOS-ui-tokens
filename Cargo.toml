@@ -1,18 +1,18 @@
 [package]
-name = "sigmaos-omarchy-ui"
+name = "sigmaos-ui-tokens"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS component: sigmaos-omarchy-ui"
-repository = "https://github.com/__GITHUB_ORG__/sigmaos-omarchy-ui"
+description = "SigmaOS component: sigmaos-ui-tokens"
+repository = "https://github.com/__GITHUB_ORG__/sigmaos-ui-tokens"
 license = "Apache-2.0"
 keywords = ["sigmaos", "os", "systems"]
 categories = ["os"]
 publish = false
 
 [lib]
-name = "sigmaos_omarchy_ui"
+name = "sigmaos_ui_tokens"
 path = "src/lib.rs"
 crate-type = ["rlib"]
 

@@ -1,6 +1,6 @@
-//! SigmaOS-omarchy-ui component.
+//! SigmaOS-ui-tokens component.
 //!
-//! Rust implementation of `omacom/omarchy-ui`: Omarchy's UI component
+//! Rust implementation of `omacom/omarchy-ui`: SigmaOS's UI component
 //! library core — design tokens (colors/spacing/radius/typography)
 //! and component definitions consumed by Quickshell/Waybar.
 
@@ -33,7 +33,7 @@ pub struct Tokens {
 }
 
 impl Tokens {
-    /// Default Omarchy dark tokens.
+    /// Default SigmaOS dark tokens.
     pub fn default() -> Self {
         Self {
             colors: vec![
@@ -112,7 +112,7 @@ impl Component {
     }
 }
 
-/// Default Omarchy component set.
+/// Default SigmaOS component set.
 pub fn default_components() -> Vec<Component> {
     vec![
         Component::new("button", "Button", "button").props(&["bg", "fg", "radius", "spacing"]),

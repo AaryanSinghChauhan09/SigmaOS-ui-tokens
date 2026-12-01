@@ -1,16 +1,16 @@
 [component]
-name = "omarchy-ui"
+name = "ui-tokens"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "omarchy-ui port — UI component + design token model"
+description = "ui-tokens port — UI component + design token model"
 upstream = ["https://github.com/omacom/omarchy-ui"]
 
 [contract]
 provides = ["ui-tokens", "components", "spacing-scale"]
-depends_on = ["omarchy"]
+depends_on = ["sigmaos-userland"]
 
 [maturity]
 status = "Beta"
-test_evidence = "cargo test: omarchy-ui tests pass"
+test_evidence = "cargo test: ui-tokens tests pass"
 next_milestone = "Hardware and runtime integration"
