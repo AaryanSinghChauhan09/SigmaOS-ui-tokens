@@ -1,6 +1,6 @@
 //! SigmaOS-ui-tokens component.
 //!
-//! Rust implementation of `omacom/omarchy-ui`: SigmaOS's UI component
+//! Rust implementation of `AaryanSinghChauhan09/sigmaos-ui`: SigmaOS's UI component
 //! library core — design tokens (colors/spacing/radius/typography)
 //! and component definitions consumed by Quickshell/Waybar.
 

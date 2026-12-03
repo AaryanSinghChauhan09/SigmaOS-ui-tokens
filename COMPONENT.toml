@@ -4,7 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "ui-tokens port — UI component + design token model"
-upstream = ["https://github.com/omacom/omarchy-ui"]
+upstream = ["https://github.com/AaryanSinghChauhan09/sigmaos-ui"]
 
 [contract]
 provides = ["ui-tokens", "components", "spacing-scale"]
