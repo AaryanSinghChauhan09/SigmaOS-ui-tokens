@@ -1,6 +1,6 @@
 //! ui-tokens — UI design tokens + components CLI.
 
-use sigmaos_ui_tokens::{Tokens, default_components};
+use sigmaos_ui_tokens::{default_components, Tokens};
 
 fn main() {
     let t = Tokens::default();

@@ -37,12 +37,36 @@ impl Tokens {
     pub fn default() -> Self {
         Self {
             colors: vec![
-                ColorToken { name: "bg".into(), hex: "#1e1e2e".into(), alpha: 1.0 },
-                ColorToken { name: "fg".into(), hex: "#cdd6f4".into(), alpha: 1.0 },
-                ColorToken { name: "accent".into(), hex: "#89b4fa".into(), alpha: 1.0 },
-                ColorToken { name: "surface".into(), hex: "#313244".into(), alpha: 1.0 },
-                ColorToken { name: "danger".into(), hex: "#f38ba8".into(), alpha: 1.0 },
-                ColorToken { name: "border".into(), hex: "#45475a".into(), alpha: 1.0 },
+                ColorToken {
+                    name: "bg".into(),
+                    hex: "#1e1e2e".into(),
+                    alpha: 1.0,
+                },
+                ColorToken {
+                    name: "fg".into(),
+                    hex: "#cdd6f4".into(),
+                    alpha: 1.0,
+                },
+                ColorToken {
+                    name: "accent".into(),
+                    hex: "#89b4fa".into(),
+                    alpha: 1.0,
+                },
+                ColorToken {
+                    name: "surface".into(),
+                    hex: "#313244".into(),
+                    alpha: 1.0,
+                },
+                ColorToken {
+                    name: "danger".into(),
+                    hex: "#f38ba8".into(),
+                    alpha: 1.0,
+                },
+                ColorToken {
+                    name: "border".into(),
+                    hex: "#45475a".into(),
+                    alpha: 1.0,
+                },
             ],
             spacing: vec![4, 8, 12, 16, 24, 32, 48],
             radius: vec![4, 8, 12, 16],
@@ -120,7 +144,8 @@ pub fn default_components() -> Vec<Component> {
         Component::new("input", "Input", "input").props(&["bg", "fg", "border", "radius"]),
         Component::new("bar", "Bar Module", "bar-module").props(&["bg", "fg", "spacing"]),
         Component::new("menu", "Menu", "menu").props(&["surface", "border", "radius"]),
-        Component::new("notification", "Notification", "notification").props(&["surface", "accent", "radius"]),
+        Component::new("notification", "Notification", "notification")
+            .props(&["surface", "accent", "radius"]),
     ]
 }
 

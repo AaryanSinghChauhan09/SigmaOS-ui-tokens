@@ -1,6 +1,6 @@
 //! Integration tests for sigmaos-ui-tokens.
 
-use sigmaos_ui_tokens::{Tokens, default_components};
+use sigmaos_ui_tokens::{default_components, Tokens};
 
 #[test]
 fn test_token_css() {
