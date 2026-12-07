@@ -33,8 +33,38 @@ pub struct Tokens {
 }
 
 impl Tokens {
+    /// Get color token by name.
+    pub fn color(&self, name: &str) -> Option<&ColorToken> {
+        self.colors.iter().find(|c| c.name == name)
+    }
+    /// CSS custom properties fragment.
+    pub fn css_vars(&self) -> String {
+        let mut s = String::new();
+        for c in &self.colors {
+            s.push_str(&format!("--{}: {};\n", c.name, c.hex));
+        }
+        for (i, sp) in self.spacing.iter().enumerate() {
+            s.push_str(&format!("--space-{}: {}px;\n", i + 1, sp));
+        }
+        for (i, r) in self.radius.iter().enumerate() {
+            s.push_str(&format!("--radius-{}: {}px;\n", i + 1, r));
+        }
+        s.push_str(&format!("--font-family: {};\n", self.font_family));
+        s
+    }
+    /// Quickshell color props.
+    pub fn qs_colors(&self) -> String {
+        let mut s = String::new();
+        for c in &self.colors {
+            s.push_str(&format!("color{}.{}: \"{}\"\n", c.name, "", c.hex));
+        }
+        s
+    }
+}
+
+impl Default for Tokens {
     /// Default SigmaOS dark tokens.
-    pub fn default() -> Self {
+    fn default() -> Self {
         Self {
             colors: vec![
                 ColorToken {
@@ -73,33 +103,6 @@ impl Tokens {
             font_sizes: vec![11, 13, 16, 20, 24],
             font_family: "Inter".into(),
         }
-    }
-    /// Get color token by name.
-    pub fn color(&self, name: &str) -> Option<&ColorToken> {
-        self.colors.iter().find(|c| c.name == name)
-    }
-    /// CSS custom properties fragment.
-    pub fn css_vars(&self) -> String {
-        let mut s = String::new();
-        for c in &self.colors {
-            s.push_str(&format!("--{}: {};\n", c.name, c.hex));
-        }
-        for (i, sp) in self.spacing.iter().enumerate() {
-            s.push_str(&format!("--space-{}: {}px;\n", i + 1, sp));
-        }
-        for (i, r) in self.radius.iter().enumerate() {
-            s.push_str(&format!("--radius-{}: {}px;\n", i + 1, r));
-        }
-        s.push_str(&format!("--font-family: {};\n", self.font_family));
-        s
-    }
-    /// Quickshell color props.
-    pub fn qs_colors(&self) -> String {
-        let mut s = String::new();
-        for c in &self.colors {
-            s.push_str(&format!("color{}.{}: \"{}\"\n", c.name, "", c.hex));
-        }
-        s
     }
 }
 
