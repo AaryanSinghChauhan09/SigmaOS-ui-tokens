@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ui-tokens-maintenance
-description: Maintain SigmaOS-ui-tokens (system): ui-tokens port — UI component + design token model
+description: "Maintain SigmaOS-ui-tokens (system): ui-tokens port — UI component + design token model"
 ---
 
 # SigmaOS-ui-tokens Maintenance & Parity Skill
