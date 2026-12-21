@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-ui-tokens` code, tests, manifests, or
 | **Category** | Utilities |
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Tier 2 |
 | **Provides** | "ui-tokens", "components", "spacing-scale" |
 | **Depends on** | "sigmaos-userland" |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Beta
+- **Test Evidence:** cargo test: ui-tokens tests pass
+- **Next Milestone:** Hardware and runtime integration
+- **CI Workflows:** component-ci.yml
+- **Git State:** `main` @ eb90a9f; uncommitted changes present
 
 ## 3. Rules & Guidelines
 

@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-ui-tokens
 - **Description:** ui-tokens port — UI component + design token model
-- **Implementation:** Rust crate — 2 source file(s), ~313 LOC
+- **Implementation:** Rust — 3 source file(s), ~324 LOC + 1 shell script(s), ~76 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs: fix AGENTS.md title component name (2026-12-20)
