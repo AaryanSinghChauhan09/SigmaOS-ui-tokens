@@ -6,7 +6,7 @@ ui-tokens port — UI component + design token model
 
 SigmaOS-ui-tokens is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `ui-tokens` `components` `spacing-scale`
+**Provides:** `ui-tokens`, `components`, `spacing-scale`
 
 **Depends on:** `sigmaos-userland`
 
