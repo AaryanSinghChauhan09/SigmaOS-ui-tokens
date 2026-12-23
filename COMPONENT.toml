@@ -1,5 +1,5 @@
 [component]
-name = "ui-tokens"
+name = "SigmaOS-ui-tokens"
 tier = 2
 stability = "beta"
 language = "rust"
