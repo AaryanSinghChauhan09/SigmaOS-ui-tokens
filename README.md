@@ -41,3 +41,7 @@ Hardware and runtime integration — see `COMPONENT.toml`.
 
 - [SigmaOS-desktop](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop)
 - [SigmaOS-gtk](https://github.com/AaryanSinghChauhan09/SigmaOS-gtk)
+
+## Depends on
+
+- [SigmaOS-userland](https://github.com/AaryanSinghChauhan09/SigmaOS-userland) — SigmaOS userland — the user-space layer of the sovereign, auditable Arch-based distribution
