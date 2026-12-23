@@ -21,7 +21,7 @@ Use this skill whenever modifying `SigmaOS-ui-tokens` code, tests, manifests, or
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
 | **Provides** | "ui-tokens", "components", "spacing-scale" |
-| **Depends on** | "sigmaos-userland" |
+| **Depends on** | "SigmaOS-userland" |
 
 ## 2. Current Status
 
