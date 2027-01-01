@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: ui-tokens port — UI component + design token model
- ui-tokens port — UI component + design token model
+ SigmaOS component: ui-tokens port — UI component + design token model
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
