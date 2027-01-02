@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! SigmaOS-ui-tokens — design-token CLI.
 //!
 //! Commands:
