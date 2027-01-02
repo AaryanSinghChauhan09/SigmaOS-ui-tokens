@@ -1,6 +1,7 @@
 ## SigmaOS-ui-tokens
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-ui-tokens — Development Plan
 - [ui-tokens_Wiki](ui-tokens_Wiki.md) — SigmaOS-ui-tokens Component Wiki
 
 ## Fleet
